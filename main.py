@@ -3,9 +3,10 @@
 import os
 
 LINE = (
-    "Don't sell your only green position, up 212%, to average down the red "
-    "one, down 63%: by Friday you'll own more of the loser, none of the "
-    "winner, and a screenshot you still can't open."
+    "Don't sell your only green, up 212%, to average down the red at -63%: "
+    "you're not rescuing it, you're firing your winner to fund the loser "
+    "— by Friday you'll own more red, no green, and a screenshot you "
+    "can't open."
 )
 
 
